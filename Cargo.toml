@@ -5,9 +5,10 @@ edition = "2024"
 rust-version = "1.99"
 description = "Extra notification channels, such as Discord, for Laravel for Rust."
 license = "MIT"
+repository = "https://github.com/theanupambista/laravel-rust-notification-channels"
 keywords = ["laravel", "notifications", "discord"]
 categories = ["web-programming"]
-include = ["src/**", "Cargo.toml", "README.md"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
 
 [features]
 default = ["discord"]
