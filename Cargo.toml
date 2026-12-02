@@ -1,0 +1,21 @@
+[package]
+name = "laravel-rust-notification-channels"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Extra notification channels, such as Discord, for Laravel for Rust."
+license = "MIT"
+keywords = ["laravel", "notifications", "discord"]
+categories = ["web-programming"]
+include = ["src/**", "Cargo.toml", "README.md"]
+
+[features]
+default = ["discord"]
+discord = []
+
+[dependencies]
+laravel-rust = { version = "0.1", default-features = false }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
